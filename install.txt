@@ -1,0 +1,17 @@
+PANDUAN INSTALASI MANUAL
+=========================
+
+Jika kamu ingin memasang Bill CLI secara manual tanpa bantuan installer otomatis:
+
+1. LINUX / MAC:
+   - Copy file binary ke folder PATH kamu, contoh:
+     sudo cp bill /usr/local/bin/
+   - Beri izin eksekusi:
+     chmod +x /usr/local/bin/bill
+
+2. WINDOWS:
+   - Buat folder baru, misal: C:\tools\bill
+   - Masukkan file bill.exe ke sana.
+   - Tambahkan "C:\tools\bill" ke System PATH di Environment Variables.
+
+Setelah itu, silakan buka terminal baru dan ketik "bill help".
